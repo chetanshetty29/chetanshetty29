@@ -71,6 +71,6 @@ for i, (lang, size) in enumerate(languages.most_common(4)):
     label(800, y, f"{share:.1%}", 15)
     for w, color in [(160, "#21314a"), (160*share, [cyan,"#499ffa","#998afa","#59c9aa"][i])]:
         parts.append(f'<rect x="624" y="{y-10}" width="{w}" height="8" rx="4" fill="{color}"/>')
-label(470, 199, f"{repos} public projects · excludes forks & profile", 14)
+label(470, 199, f"Public projects: {repos} · excludes forks & profile", 14)
 parts.append("</svg>")
 (out / "activity.svg").write_text("\n".join(parts), encoding="utf-8")
