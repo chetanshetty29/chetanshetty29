@@ -6,6 +6,8 @@ from html import escape
 from pathlib import Path
 from urllib.request import Request, urlopen
 
+from hero import render
+
 owner = "chetanshetty29"
 out = Path("assets")
 out.mkdir(exist_ok=True)
@@ -29,6 +31,7 @@ calendar = api("graphql", """{
 days = [day for week in calendar["weeks"] for day in week["contributionDays"]][-365:]
 counts = [d["contributionCount"] for d in days]
 assert counts
+(out / "header.svg").write_text(render(counts), encoding="utf-8")
 languages = Counter()
 repos = 0
 page = 1

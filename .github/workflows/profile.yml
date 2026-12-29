@@ -8,6 +8,7 @@ on:
     paths:
       - .github/workflows/profile.yml
       - scripts/activity.py
+      - scripts/hero.py
 
 permissions:
   contents: write
@@ -31,10 +32,10 @@ jobs:
             assets/snake.svg?palette=github-dark&color_snake=#56efff&color_dots=#152338,#164675,#166baa,#279ed6,#42cedd
       - name: Publish verified SVG files
         run: |
-          python3 -c "import xml.etree.ElementTree as E; [E.parse('assets/'+n+'.svg') for n in ('snake','activity')]"
+          python3 -c "import xml.etree.ElementTree as E; [E.parse('assets/'+n+'.svg') for n in ('snake','activity','header')]"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/activity.svg assets/snake.svg
+          git add assets/header.svg assets/activity.svg assets/snake.svg
           if ! git diff --cached --quiet; then
             git commit -m "Refresh public profile graphics"
             git pull --rebase origin main
