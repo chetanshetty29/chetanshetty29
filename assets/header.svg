@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="Hi, I'm Chetan Shetty. Python and backend engineering.">
+<defs>
+ <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
+ <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#407599" opacity=".4"/></pattern>
+ <style>
+ .msg{opacity:0;animation:show 20s infinite}.typed{animation:typing 5s steps(32,end) infinite}
+ @keyframes show{0%,24.95%{opacity:1}25%,100%{opacity:0}}
+ @keyframes typing{0%{clip-path:inset(0 100% 0 0)}43%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
+ @media(prefers-reduced-motion:reduce){.msg,.typed{animation:none}.first{opacity:1}}
+ </style>
+</defs>
+<rect width="960" height="260" rx="20" fill="url(#bg)"/>
+<rect x="576" width="384" height="260" rx="20" fill="url(#dots)"/>
+<g font-family="DejaVu Sans Mono,monospace" fill="#5de3f4">
+<path d="M43 54h32" stroke="#58daf6" stroke-width="3"/>
+<text x="89" y="59" font-size="15" letter-spacing="2.3">BACKEND ENGINEERING  /  PYTHON</text>
+<text x="40" y="137" font-family="DejaVu Sans,sans-serif" font-size="53" font-weight="700" letter-spacing="-2" fill="#f5faff">Hi, I’m Chetan Shetty</text>
+<text x="43" y="198" font-size="22">&gt;</text>
+<svg x="69" y="169" width="490" height="45" overflow="hidden">
+<g class="msg first" style="animation-delay:0s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Building backend applications</text></g></g>
+<g class="msg " style="animation-delay:5s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Exploring distributed systems</text></g></g>
+<g class="msg " style="animation-delay:10s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Learning system design</text></g></g>
+<g class="msg " style="animation-delay:15s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Understanding database internals</text></g></g>
+</svg>
+</g>
+<g stroke="#328bd5" stroke-width="2" fill="#0c2340">
+<path fill="none" d="M634 130h61q15 0 15-15V80q0-15 15-15h60M695 130q15 0 15 15v35q0 15 15 15h60M785 65h35q15 0 15 15v35q0 15 15 15h50M785 195h35q15 0 15-15v-35q0-15 15-15"/>
+<g transform="translate(634 130)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#54deef"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-7l7 7-7 7M1 7h11"/></g><g transform="translate(785 65)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#328bd5"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8h22M-11 0h22M-11 8h22"/></g><g transform="translate(785 195)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#328bd5"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8h22M-11 0h22M-11 8h22"/></g><g transform="translate(900 130)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#54deef"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8v16a11 4 0 0 0 22 0v-16a11 4 0 0 0-22 0a11 4 0 0 0 22 0M-11 0a11 4 0 0 0 22 0"/></g>
+<circle cx="710" cy="130" r="5" fill="#6ef3ff"/><circle cx="835" cy="130" r="5" fill="#6ef3ff"/>
+</g></svg>
