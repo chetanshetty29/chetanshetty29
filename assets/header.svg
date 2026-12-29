@@ -1,30 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260" role="img" aria-label="Hi, I'm Chetan Shetty. Python and backend engineering.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="302" viewBox="0 0 1000 302" role="img" aria-labelledby="title desc">
+<title id="title">Chetan Shetty · Aspiring software engineer</title>
+<desc id="desc">A Python backend receives an order and stores its result. A retry with the same key and payload reuses that result.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#08111f"/><stop offset="1" stop-color="#0c2340"/></linearGradient>
- <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#407599" opacity=".4"/></pattern>
- <style>
- .msg{opacity:0;animation:show 20s infinite}.typed{animation:typing 5s steps(32,end) infinite}
- @keyframes show{0%,24.95%{opacity:1}25%,100%{opacity:0}}
- @keyframes typing{0%{clip-path:inset(0 100% 0 0)}43%,85%{clip-path:inset(0 0 0 0)}100%{clip-path:inset(0 100% 0 0)}}
- @media(prefers-reduced-motion:reduce){.msg,.typed{animation:none}.first{opacity:1}}
- </style>
+  <linearGradient id="night" x2="1" y2=".4"><stop stop-color="#081223"/><stop offset="1" stop-color="#07152b"/></linearGradient>
+  <radialGradient id="aura"><stop stop-color="#116dc3" stop-opacity=".48"/><stop offset="1" stop-color="#116dc3" stop-opacity="0"/></radialGradient>
+  <linearGradient id="lid" x2="1" y2="1"><stop stop-color="#0d4181"/><stop offset=".62" stop-color="#1764aa"/><stop offset="1" stop-color="#4edfee"/></linearGradient>
+  <linearGradient id="side"><stop stop-color="#14558e"/><stop offset="1" stop-color="#092248"/></linearGradient>
+  <pattern id="mesh" width="64" height="32" patternUnits="userSpaceOnUse"><path d="M0 0L64 32M0 32L64 0" stroke="#4a94d2" stroke-width=".75" opacity=".21"/></pattern>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#30537b"/></pattern>
+  <clipPath id="edge"><rect width="1000" height="302" rx="22"/></clipPath>
+  <g id="unit" stroke-linejoin="round" stroke-width="1.55">
+    <path d="M-77 0L0 38.5 77 0V22L0 60.5-77 22Z" fill="#092649" stroke="#389edd"/>
+    <path d="M0 38.5L77 0V22L0 60.5Z" fill="url(#side)" stroke="#389edd"/>
+    <path d="M-77 0L0-38.5 77 0 0 38.5Z" fill="url(#lid)" stroke="#6cdcfb"/>
+    <path d="M-63 0L0-31.5 63 0 0 31.5Z" fill="none" stroke="#a3f5ff" opacity=".42"/>
+    <path d="M-65 17l27 13.5M-30 34.5l4 2" stroke="#64f7ff" stroke-width="3" stroke-linecap="round"/>
+    <path d="M16 39l0 6m6-9v6m6-9v6m6-9v6m6-9v6m6-9v6m6-9v6m6-9v6" stroke="#56bdff" opacity=".7"/>
+  </g>
+  <clipPath id="reveal"><rect class="type" x="0" y="0" width="450" height="48"/></clipPath>
+  <style>
+    .mono{font-family:Consolas,'DejaVu Sans Mono',monospace}
+    .type{animation:typing 5s steps(29,end) infinite}
+    .phrase{opacity:0;animation:swap 20s infinite}
+    .flow{stroke-dasharray:9 170;animation:route 3s linear infinite}
+    .first{animation:in 10s infinite}.again{animation:out 10s infinite;opacity:0}
+    @keyframes typing{0%{transform:scaleX(.01)}43%,86%{transform:scaleX(1)}100%{transform:scaleX(.01)}}
+    @keyframes swap{0%,24.99%{opacity:1}25%,100%{opacity:0}}
+    @keyframes route{0%{stroke-dashoffset:179}100%{stroke-dashoffset:0}}
+    @keyframes in{0%,45%,100%{opacity:1}50%,95%{opacity:0}}
+    @keyframes out{0%,45%,100%{opacity:0}50%,95%{opacity:1}}
+    @media(prefers-reduced-motion:reduce){.type,.phrase,.flow,.first,.again{animation:none}.still{opacity:1}}
+  </style>
 </defs>
-<rect width="960" height="260" rx="20" fill="url(#bg)"/>
-<rect x="576" width="384" height="260" rx="20" fill="url(#dots)"/>
-<g font-family="DejaVu Sans Mono,monospace" fill="#5de3f4">
-<path d="M43 54h32" stroke="#58daf6" stroke-width="3"/>
-<text x="89" y="59" font-size="15" letter-spacing="2.3">BACKEND ENGINEERING  /  PYTHON</text>
-<text x="40" y="137" font-family="DejaVu Sans,sans-serif" font-size="53" font-weight="700" letter-spacing="-2" fill="#f5faff">Hi, I’m Chetan Shetty</text>
-<text x="43" y="198" font-size="22">&gt;</text>
-<svg x="69" y="169" width="490" height="45" overflow="hidden">
-<g class="msg first" style="animation-delay:0s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Building backend applications</text></g></g>
-<g class="msg " style="animation-delay:5s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Exploring distributed systems</text></g></g>
-<g class="msg " style="animation-delay:10s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Learning system design</text></g></g>
-<g class="msg " style="animation-delay:15s"><g class="typed"><text x="0" y="29" font-size="22" fill="#9edaff">Understanding database internals</text></g></g>
-</svg>
+<g clip-path="url(#edge)">
+<rect width="1000" height="302" fill="url(#night)"/>
+<ellipse cx="775" cy="150" rx="300" ry="215" fill="url(#aura)"/>
+<rect x="543" width="457" height="302" fill="url(#mesh)"/>
+<rect x="0" y="260" width="550" height="42" fill="url(#dots)" opacity=".48"/>
+<g class="mono" font-size="17" fill="#60e7f5">
+  <path d="M48 53l8 8-8 8m14 0h10" stroke="#60e7f5" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="91" y="67" letter-spacing="2.1">ASPIRING SOFTWARE ENGINEER</text>
+  <text x="42" y="155" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="-2.8" fill="#f3f8ff">Chetan Shetty<tspan fill="#59e4f4">.</tspan></text>
+  <g transform="translate(48 187)" clip-path="url(#reveal)" font-size="23" fill="#b0d5ff">
+    <text class="phrase still" style="animation-delay:0s" x="0" y="30">Building APIs with Python<tspan fill="#54edf7">_</tspan></text>
+    <text class="phrase " style="animation-delay:5s" x="0" y="30">Exploring distributed systems<tspan fill="#54edf7">_</tspan></text>
+    <text class="phrase " style="animation-delay:10s" x="0" y="30">Learning how databases work<tspan fill="#54edf7">_</tspan></text>
+    <text class="phrase " style="animation-delay:15s" x="0" y="30">Experimenting with AI ideas<tspan fill="#54edf7">_</tspan></text>
+  </g>
 </g>
-<g stroke="#328bd5" stroke-width="2" fill="#0c2340">
-<path fill="none" d="M634 130h61q15 0 15-15V80q0-15 15-15h60M695 130q15 0 15 15v35q0 15 15 15h60M785 65h35q15 0 15 15v35q0 15 15 15h50M785 195h35q15 0 15-15v-35q0-15 15-15"/>
-<g transform="translate(634 130)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#54deef"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-7l7 7-7 7M1 7h11"/></g><g transform="translate(785 65)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#328bd5"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8h22M-11 0h22M-11 8h22"/></g><g transform="translate(785 195)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#328bd5"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8h22M-11 0h22M-11 8h22"/></g><g transform="translate(900 130)"><rect x="-24" y="-24" width="48" height="48" rx="12" stroke="#54deef"/><path stroke="#83e7ff" fill="none" stroke-linecap="round" d="M-11-8v16a11 4 0 0 0 22 0v-16a11 4 0 0 0-22 0a11 4 0 0 0 22 0M-11 0a11 4 0 0 0 22 0"/></g>
-<circle cx="710" cy="130" r="5" fill="#6ef3ff"/><circle cx="835" cy="130" r="5" fill="#6ef3ff"/>
-</g></svg>
+<g transform="translate(765 99)">
+  <path d="M-115 77L0 20 115 77 0 134Z" stroke="#2489c5" fill="#04182e" opacity=".65"/>
+  <path d="M-102 77L0 26 102 77 0 128Z" stroke="#40cbef" stroke-width="1.2" fill="#0b315a"/>
+  <use href="#unit" y="68"/><use href="#unit" y="34"/><use href="#unit"/>
+  <path d="M-17-8l-17 8 17 8m34-16 17 8-17 8M10-14l-20 28" fill="none" stroke="#c6ffff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path id="paths" d="M570 116l49 24 32-16 36 18M842 141l45-22 32 16 48-24" stroke="#298bc7" stroke-width="2.3"/>
+  <use href="#paths" stroke="#7ffaff" stroke-width="4" class="flow"/>
+  <g fill="#7dffff" stroke="#17658a" stroke-width="3"><circle cx="570" cy="116" r="6"/><circle cx="967" cy="111" r="6"/></g>
+</g>
+<g class="mono" text-anchor="middle" font-size="16">
+  <rect x="613" y="22" width="304" height="32" rx="16" fill="#08203d" stroke="#2e6899"/>
+  <text x="765" y="44" fill="#b8e4ff">POST /orders · key 42</text>
+  <rect x="589" y="247" width="352" height="35" rx="17" fill="#061a32" stroke="#23759b"/>
+  <text class="first" x="765" y="270" fill="#61f1f8">01  Create order · save result</text>
+  <text class="again" x="765" y="270" fill="#61f1f8">02  Same request · reuse result</text>
+</g></g></svg>
