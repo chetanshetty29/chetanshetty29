@@ -2,7 +2,7 @@
 <rect width="900" height="222" rx="16" fill="#0b1525"/>
 <path d="M440 26v170" stroke="#243750"/>
 <text x="28" y="37" fill="#54e6f4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">GITHUB ACTIVITY</text>
-<text x="28" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">7</text>
+<text x="28" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">9</text>
 <text x="242" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">3</text>
 <text x="28" y="117" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Contributions</text>
 <text x="242" y="117" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Active days</text>
@@ -57,12 +57,12 @@
 <rect x="376.0" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="383.25" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="390.5" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
-<rect x="397.75" y="155.20204102886728" width="5" height="11.797958971132712" rx="2" fill="#329eff"/>
+<rect x="397.75" y="153.68629150101523" width="5" height="13.313708498984761" rx="2" fill="#329eff"/>
 <text x="28" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">2025-12-30   –   2026-12-29</text>
 <text x="470" y="37" fill="#54e6f4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">LANGUAGES BY CODE SIZE</text>
 <text x="470" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Python</text>
 <text x="800" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">100.0%</text>
 <rect x="624" y="58" width="160" height="8" rx="4" fill="#21314a"/>
 <rect x="624" y="58" width="160.0" height="8" rx="4" fill="#54e6f4"/>
-<text x="470" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">1 public projects · excludes forks &amp; profile</text>
+<text x="470" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Public projects: 1 · excludes forks &amp; profile</text>
 </svg>
