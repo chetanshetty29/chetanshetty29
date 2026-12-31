@@ -58,7 +58,7 @@
 <rect x="383.25" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="390.5" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="397.75" y="150.03337045290425" width="5" height="16.966629547095764" rx="2" fill="#329eff"/>
-<text x="28" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">2025-12-31   –   2026-12-30</text>
+<text x="28" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">2026-01-01   –   2026-12-31</text>
 <text x="470" y="37" fill="#54e6f4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">LANGUAGES BY CODE SIZE</text>
 <text x="470" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Python</text>
 <text x="800" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">100.0%</text>
