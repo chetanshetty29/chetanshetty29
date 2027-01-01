@@ -36,9 +36,6 @@ I build REST APIs with FastAPI and Pydantic, explore data storage with SQL and R
 
 ## GitHub activity
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub contributions and active days over the past year, plus languages by bytes across public projects, excluding forks and this profile.">
-
-<img src="./assets/snake.svg" width="100%" alt="Animated snake following my GitHub contribution calendar.">
 
 <details>
 <summary>How does the animation work?</summary>
