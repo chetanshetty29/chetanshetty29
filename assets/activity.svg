@@ -2,7 +2,7 @@
 <rect width="900" height="222" rx="16" fill="#0b1525"/>
 <path d="M440 26v170" stroke="#243750"/>
 <text x="28" y="37" fill="#54e6f4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">GITHUB ACTIVITY</text>
-<text x="28" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">23</text>
+<text x="28" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">24</text>
 <text x="242" y="92" fill="#ffffff" font-family="DejaVu Sans, sans-serif" font-size="40" font-weight="700">4</text>
 <text x="28" y="117" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Contributions</text>
 <text x="242" y="117" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="500">Active days</text>
@@ -56,25 +56,25 @@
 <rect x="368.75" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="376.0" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
 <rect x="383.25" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
-<rect x="390.5" y="165.0" width="5" height="2.0" rx="2" fill="#344661"/>
-<rect x="397.75" y="146.23833696070628" width="5" height="20.76166303929372" rx="2" fill="#329eff"/>
-<text x="28" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">2026-01-02   –   2027-01-01</text>
+<rect x="390.5" y="159.34314575050763" width="5" height="7.656854249492381" rx="2" fill="#329eff"/>
+<rect x="397.75" y="146.66969722017663" width="5" height="20.33030277982336" rx="2" fill="#329eff"/>
+<text x="28" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">2026-01-03   –   2027-01-02</text>
 <text x="470" y="37" fill="#54e6f4" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">LANGUAGES BY CODE SIZE</text>
 <text x="470" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">HTML</text>
-<text x="800" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">99.6%</text>
+<text x="800" y="68" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">99.5%</text>
 <rect x="624" y="58" width="160" height="8" rx="4" fill="#21314a"/>
-<rect x="624" y="58" width="159.36284604452365" height="8" rx="4" fill="#54e6f4"/>
+<rect x="624" y="58" width="159.25881201622204" height="8" rx="4" fill="#54e6f4"/>
 <text x="470" y="99" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">Python</text>
 <text x="800" y="99" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">0.2%</text>
 <rect x="624" y="89" width="160" height="8" rx="4" fill="#21314a"/>
-<rect x="624" y="89" width="0.2825637863482173" height="8" rx="4" fill="#499ffa"/>
+<rect x="624" y="89" width="0.29422532135870627" height="8" rx="4" fill="#499ffa"/>
 <text x="470" y="130" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">CSS</text>
-<text x="800" y="130" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">0.1%</text>
+<text x="800" y="130" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">0.2%</text>
 <rect x="624" y="120" width="160" height="8" rx="4" fill="#21314a"/>
-<rect x="624" y="120" width="0.20708196271078114" height="8" rx="4" fill="#998afa"/>
+<rect x="624" y="120" width="0.24304154388115562" height="8" rx="4" fill="#998afa"/>
 <text x="470" y="161" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">JavaScript</text>
 <text x="800" y="161" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="500">0.1%</text>
 <rect x="624" y="151" width="160" height="8" rx="4" fill="#21314a"/>
-<rect x="624" y="151" width="0.14750820641736082" height="8" rx="4" fill="#59c9aa"/>
+<rect x="624" y="151" width="0.20392111853810405" height="8" rx="4" fill="#59c9aa"/>
 <text x="470" y="199" fill="#c6d6ea" font-family="DejaVu Sans, sans-serif" font-size="14" font-weight="500">Public projects: 4 · excludes forks &amp; profile</text>
 </svg>
